@@ -1,0 +1,28 @@
+.Aurora_Checkbox {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  cursor: pointer;
+  user-select: none;
+}
+
+.Aurora_Checkbox_disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.Aurora_Checkbox_input {
+  width: 1rem;
+  height: 1rem;
+  cursor: pointer;
+  accent-color: black;
+  flex-shrink: 0;
+}
+
+.Aurora_Checkbox_disabled .Aurora_Checkbox_input {
+  cursor: not-allowed;
+}
+
+.Aurora_Checkbox_label {
+  font-size: 0.95rem;
+}

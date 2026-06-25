@@ -1,4 +1,8 @@
 export * from './components/Button'
 export * from './components/Accordion'
 export * from './components/Input'
+export * from './components/Badge'
+export * from './components/Tooltip'
+export * from './components/Checkbox'
+export * from './components/Select'
 import './styles/utils.css'

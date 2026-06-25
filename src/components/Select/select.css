@@ -1,0 +1,31 @@
+.Aurora_Select {
+  display: flex;
+  flex-direction: column;
+  text-transform: capitalize;
+}
+
+.Aurora_Select_control {
+  padding: 1rem 0.5rem;
+  border-radius: 0.3rem;
+  border: 2px solid gray;
+  margin-top: 0.5rem;
+  background-color: white;
+  cursor: pointer;
+  appearance: auto;
+}
+
+.Aurora_Select_control:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.Aurora_Select_control_error {
+  border: 1px solid red;
+}
+
+.Aurora_Select_error {
+  color: red;
+  font-size: medium;
+  text-transform: none;
+  margin-top: 0.2rem;
+}
