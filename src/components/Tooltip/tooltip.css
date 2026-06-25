@@ -1,0 +1,48 @@
+.Aurora_Tooltip_wrapper {
+  position: relative;
+  display: inline-flex;
+}
+
+.Aurora_Tooltip {
+  position: absolute;
+  background-color: #111827;
+  color: #fff;
+  font-size: 0.75rem;
+  padding: 0.35rem 0.65rem;
+  border-radius: 0.3rem;
+  white-space: nowrap;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.15s ease;
+  z-index: 10;
+}
+
+.Aurora_Tooltip_wrapper:hover .Aurora_Tooltip,
+.Aurora_Tooltip_wrapper:focus-within .Aurora_Tooltip {
+  opacity: 1;
+}
+
+/* Positioning */
+.Aurora_Tooltip_top {
+  bottom: calc(100% + 6px);
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.Aurora_Tooltip_bottom {
+  top: calc(100% + 6px);
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.Aurora_Tooltip_left {
+  right: calc(100% + 6px);
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.Aurora_Tooltip_right {
+  left: calc(100% + 6px);
+  top: 50%;
+  transform: translateY(-50%);
+}
